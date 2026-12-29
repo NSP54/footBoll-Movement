@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            border: 2px solid black;
+            height: 55vh;
+            width: 55vw;
+            background-color: aliceblue;
+            margin: auto;
+            margin-top: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+        .container img{
+            object-fit: cover;
+            height: 100%;
+            width: 100%;
+
+        }
+        body{
+            background-color: black;
+        }
+        .boll{
+            height: 55px;
+            border: 2px solid black;
+            width: 55px;
+            border-radius: 88px;
+            position: absolute;
+            bottom: 0;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+             
+            overflow: hidden;
+            animation: yy 1s ease-out infinite alternate ,
+              bb 3s linear infinite alternate;
+        }
+        .boll img{
+            object-fit: cover;
+            height: 55px;
+            width: 100%;
+        }
+        @keyframes bb {
+              from{
+                left:0%;
+
+              }
+              
+            0%{
+                rotate: calc(3deg);
+            }
+            5%{
+                rotate: calc(5deg);
+            }
+            15%{
+                rotate: calc(15deg);
+            }
+            25%{
+                rotate: calc(25deg);
+            }
+            55%{
+                rotate: calc(55deg);
+            }
+            65%{
+                rotate: calc(65deg);
+            }
+            75%{
+                rotate: calc(75deg);
+            }
+            85%{
+                rotate: calc(85deg);
+            }
+            95%{
+                rotate: calc(95deg);
+            }
+            100%{
+                rotate: calc(92deg);
+            }
+            to{
+                left: 90%;
+            }
+            
+        }
+        @keyframes yy {
+            from{
+                bottom: 0%;
+            }
+            to{
+                bottom: 90%;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="/G_data/playground.jpg" alt="">
+        <div class="boll">
+            <img src="/G_data/footboll.png" alt="">
+        </div>
+
+    </div>
+</body>
+</html>
